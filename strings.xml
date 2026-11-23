@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WhatsApp Voice Assistant</string>
+    <string name="accessibility_label">WhatsApp Voice Assistant</string>
+    <string name="accessibility_description">User-approved WhatsApp navigation helper. Announces relevant screen text and clicks only after an explicit in-app request.</string>
+</resources>
